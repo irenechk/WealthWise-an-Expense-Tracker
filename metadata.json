@@ -1,0 +1,8 @@
+{
+  "name": "WealthWise",
+  "description": "Your intelligent companion for smarter spending, automated insights, and effortless financial mastery.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
