@@ -4,7 +4,6 @@
 
 WealthWise is a modern, AI-powered personal finance tracker built with **React**, **TypeScript**, and **Google Gemini AI**. It goes beyond simple expense logging by offering voice commands, receipt scanning, predictive analytics for shopping, and social spending features.
 
-![WealthWise Dashboard Mockup](https://via.placeholder.com/1200x600?text=WealthWise+Dashboard+Preview)
 
 ## 🚀 Key Features
 
